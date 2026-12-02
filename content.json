@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "note": "All swappable words for the app. Levels are ordered from 1 (least annoying) to 10 (most). Each level has one badge. Edit here, never in code.",
   "remoteUpdate": {
     "note": "Where the app looks for a newer copy of this file on launch. Must start with https://. Empty means no update check. To publish new words: raise \"version\" above, then upload the whole file to this address.",
@@ -26,7 +26,7 @@
   "ui": {
     "note": "Words on the game screen. Keep them short: they are sized for a phone.",
     "title": "How annoying are you?",
-    "tagline": "15 seconds. One bell. No mercy.",
+    "tagline": "TEST UPDATE: 15 seconds. One bell. No mercy.",
     "tapPrompt": "Tap the bell",
     "listeningPrefix": "Keep talking.",
     "timeUp": "Time is up",
