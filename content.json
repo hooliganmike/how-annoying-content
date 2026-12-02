@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "note": "All swappable words for the app. Levels are ordered from 1 (least annoying) to 10 (most). Each level has one badge. Edit here, never in code.",
   "remoteUpdate": {
     "note": "Where the app looks for a newer copy of this file on launch. Must start with https://. Empty means no update check. To publish new words: raise \"version\" above, then upload the whole file to this address.",
@@ -60,7 +60,15 @@
     "badgeCounter": "Badges: {count} of 10",
     "maxSubtitle": "Level 10 of 10 · You rang the bell",
     "maxTopBadge": "Top badge: {badge}",
-    "maxStatExtra": "All of them."
+    "maxStatExtra": "All of them.",
+    "scorePoints": "{total} of 100 points",
+    "partLoudness": "Loud",
+    "partFillerWords": "Filler",
+    "partRepetition": "Repeats",
+    "partNoPauses": "Non-stop",
+    "consentWait": "One moment…",
+    "roundFailed": "Something went wrong. Tap the bell to try again.",
+    "noWordsHeard": "We couldn't hear you clearly. Hold the phone closer and try again."
   },
   "share": {
     "note": "The shared picture and its message. {level}, {name} and {badge} are filled in. Leave link empty until the app has a store page; then put the link people should open.",
