@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "note": "All swappable words for the app. Levels are ordered from 1 (least annoying) to 10 (most). Each level has one badge. Edit here, never in code.",
   "remoteUpdate": {
     "note": "Where the app looks for a newer copy of this file on launch. Must start with https://. Empty means no update check. To publish new words: raise \"version\" above, then upload the whole file to this address.",
@@ -21,7 +21,7 @@
     { "levels": [1, 3],   "banner": "Barely a nuisance",  "primaryButton": "Try harder",    "shareButton": "Share anyway" },
     { "levels": [4, 6],   "banner": "Certified annoying", "primaryButton": "Share it",      "shareButton": "Share it" },
     { "levels": [7, 9],   "banner": "Public menace",      "primaryButton": "Share it",      "shareButton": "Share it" },
-    { "levels": [10, 10], "banner": "Max annoying!",      "primaryButton": "Brag about it", "shareButton": "Brag about it" }
+    { "levels": [10, 10], "banner": "Max ultra pro annoying!", "primaryButton": "Brag about it", "shareButton": "Brag about it" }
   ],
   "ui": {
     "note": "Words on the game screen. Keep them short: they are sized for a phone.",
