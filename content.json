@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "note": "All swappable words for the app. Levels are ordered from 1 (least annoying) to 10 (most). Each level has one badge. Edit here, never in code.",
   "remoteUpdate": {
     "note": "Where the app looks for a newer copy of this file on launch. Must start with https://. Empty means no update check. To publish new words: raise \"version\" above, then upload the whole file to this address.",
@@ -45,6 +45,18 @@
     "questionOf": "Question {n} of {count}",
     "soundOn": "Sound on",
     "soundOff": "Sound off",
+    "noAds": "No ads",
+    "removeAdsTitle": "Remove ads",
+    "removeAdsBody": "One purchase removes all ads for good.",
+    "removeAdsBuy": "Remove ads",
+    "restorePurchase": "Restore purchase",
+    "storeUnavailable": "Not available yet. Try again later.",
+    "purchaseFailed": "The purchase did not go through.",
+    "restoreStarted": "Checking for your purchase…",
+    "adsRemovedThanks": "Ads are off. Thank you!",
+    "privacyChoices": "Privacy choices",
+    "adBreak": "Ad break",
+    "adBreakHint": "Tap the X to come back.",
     "badgeCounter": "Badges: {count} of 10",
     "maxSubtitle": "Level 10 of 10 · You rang the bell",
     "maxTopBadge": "Top badge: {badge}",
@@ -73,6 +85,8 @@
     "note": "Starting weights. Tune after the Step 1 listening test with real voices.",
     "maxPoints": { "loudness": 30, "fillerWords": 30, "repetition": 25, "noPauses": 15 },
     "pointsPerLevel": 10,
+    "referenceRoundSec": 15,
+    "referenceNote": "The Talk round length the numbers below are set for. Other lengths (the developer menu offers 10 and 20) are scored fairly: filler words and repeats count per 15 seconds, and fullCreditTalkingSec is the same share of the round (12 of 15 = 80%). Loudness (an average) and pause seconds stay as they are.",
     "curves": {
       "note": "How each measurement turns into points. Tune these after real rounds; no code change needed.",
       "loudness": { "note": "Average loudness while talking, 0 to 1. At or below zeroAt scores 0, at or above fullAt scores full points.", "zeroAt": 0.1, "fullAt": 0.7 },
@@ -117,6 +131,6 @@
       "Does your friend leave voicemails?",
       "Does your friend tell people about their dreams?"
     ],
-    "secondsPerQuestion": 5
+    "secondsPerQuestion": 10
   }
 }
