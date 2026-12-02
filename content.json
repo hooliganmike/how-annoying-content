@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "note": "All swappable words for the app. Levels are ordered from 1 (least annoying) to 10 (most). Each level has one badge. Edit here, never in code.",
+  "remoteUpdate": {
+    "note": "Where the app looks for a newer copy of this file on launch. Must start with https://. Empty means no update check. To publish new words: raise \"version\" above, then upload the whole file to this address.",
+    "url": "https://raw.githubusercontent.com/hooliganmike/how-annoying-content/main/content.json"
+  },
+  "levels": [
+    { "level": 1,  "name": "Chill Vibes Only",        "badge": "The Plane Clapper",   "icon": "01-planeclap.svg",    "roast": "The plane landed. That is its whole job." },
+    { "level": 2,  "name": "Slightly Sus",            "badge": "The Slow Walker",     "icon": "02-walkers.svg",      "roast": "Taking up the whole sidewalk of life." },
+    { "level": 3,  "name": "Bombastic Side-Eye",      "badge": "The Always Late",     "icon": "03-clock.svg",        "roast": "You text \"on my way\" from the couch." },
+    { "level": 4,  "name": "Lowkey Cringe",           "badge": "The Cart Abandoner",  "icon": "04-cart.svg",         "roast": "You leave chaos wherever you park." },
+    { "level": 5,  "name": "Yapper of the Year",      "badge": "The Yapper",          "icon": "05-blah.svg",         "roast": "Fifteen seconds and not one breath." },
+    { "level": 6,  "name": "Main Character Syndrome", "badge": "The Loud Chewer",     "icon": "06-chew.svg",         "roast": "Everyone can hear you. Everyone." },
+    { "level": 7,  "name": "Highkey Out of Pocket",   "badge": "The Movie Talker",    "icon": "07-movietalk.svg",    "roast": "You narrate movies. Nobody hired you." },
+    { "level": 8,  "name": "Crashout Behavior",       "badge": "The Human Megaphone", "icon": "08-megaphone.svg",    "roast": "One volume. It is the wrong one." },
+    { "level": 9,  "name": "Certified Vibe Menace",   "badge": "The Speakerphone",    "icon": "09-speakerphone.svg", "roast": "The whole store knows your business." },
+    { "level": 10, "name": "Final Boss of Cringe",    "badge": "The 6 A.M. Alarm",    "icon": "10-alarm.svg",        "roast": "Nobody asked for you. Nobody can stop you." }
+  ],
+  "resultTiers": [
+    { "levels": [1, 3],   "banner": "Barely a nuisance",  "primaryButton": "Try harder",    "shareButton": "Share anyway" },
+    { "levels": [4, 6],   "banner": "Certified annoying", "primaryButton": "Share it",      "shareButton": "Share it" },
+    { "levels": [7, 9],   "banner": "Public menace",      "primaryButton": "Share it",      "shareButton": "Share it" },
+    { "levels": [10, 10], "banner": "Max annoying!",      "primaryButton": "Brag about it", "shareButton": "Brag about it" }
+  ],
+  "ui": {
+    "note": "Words on the game screen. Keep them short: they are sized for a phone.",
+    "title": "How annoying are you?",
+    "tagline": "15 seconds. One bell. No mercy.",
+    "tapPrompt": "Tap the bell",
+    "listeningPrefix": "Keep talking.",
+    "timeUp": "Time is up",
+    "wham": "Wham!",
+    "again": "Again",
+    "levelOfTen": "Level {level} of 10",
+    "badgeUnlocked": "Badge unlocked: {badge}",
+    "previewNote": "Preview, microphone off",
+    "modeTalk": "Talk",
+    "modeQuiz": "Quiz",
+    "modeFriends": "Friends",
+    "taglineQuiz": "10 questions. Be honest.",
+    "taglineFriends": "Pass the phone. Rat out your friend.",
+    "yes": "Yes",
+    "no": "No",
+    "questionOf": "Question {n} of {count}",
+    "soundOn": "Sound on",
+    "soundOff": "Sound off",
+    "badgeCounter": "Badges: {count} of 10",
+    "maxSubtitle": "Level 10 of 10 · You rang the bell",
+    "maxTopBadge": "Top badge: {badge}",
+    "maxStatExtra": "All of them."
+  },
+  "share": {
+    "note": "The shared picture and its message. {level}, {name} and {badge} are filled in. Leave link empty until the app has a store page; then put the link people should open.",
+    "appName": "How Annoying Are You?",
+    "link": "",
+    "message": "I got level {level} of 10: {name}. How annoying are you?",
+    "challengeButton": "Challenge a friend",
+    "challengeMessage": "I scored {level} out of 10 on How Annoying Are You? ({name}). I dare you to beat that.",
+    "footer": "15 seconds. One bell. No mercy.",
+    "failed": "Could not open sharing. Try again."
+  },
+  "statLine": "You annoy {level} out of 10 people within earshot.",
+  "talkPrompts": [
+    "Tell us about your weekend.",
+    "Explain your job to a five-year-old.",
+    "Describe the last thing you ate. In detail.",
+    "Tell us why your favorite show is the best.",
+    "Complain about traffic.",
+    "Give us your hottest take."
+  ],
+  "scoring": {
+    "note": "Starting weights. Tune after the Step 1 listening test with real voices.",
+    "maxPoints": { "loudness": 30, "fillerWords": 30, "repetition": 25, "noPauses": 15 },
+    "pointsPerLevel": 10,
+    "curves": {
+      "note": "How each measurement turns into points. Tune these after real rounds; no code change needed.",
+      "loudness": { "note": "Average loudness while talking, 0 to 1. At or below zeroAt scores 0, at or above fullAt scores full points.", "zeroAt": 0.1, "fullAt": 0.7 },
+      "repetition": { "note": "Extra times a word was repeated (said 3 times = 2 repeats). This many repeats scores full points.", "repeatsForFull": 5 },
+      "noPauses": { "note": "Longest pause in seconds. At or below fullAtOrBelowSec scores full points, at or above zeroAtSec scores 0. The points are then scaled by how long you talked (first word to last): fullCreditTalkingSec or more keeps them all, half that keeps half.", "fullAtOrBelowSec": 1.0, "zeroAtSec": 3.5, "fullCreditTalkingSec": 12 }
+    },
+    "ignoreForRepeats": {
+      "note": "Common little words that do not count as repeating yourself. Tune after testing.",
+      "words": ["a", "an", "the", "and", "or", "but", "so", "to", "of", "in", "on", "at", "for", "with", "is", "it", "its", "it's", "i", "i'm", "me", "my", "you", "your", "we", "he", "she", "they", "them", "was", "were", "be", "are", "am", "that", "this", "then", "there", "what", "just", "um", "uh"]
+    }
+  },
+  "annoyingWords": {
+    "note": "Points each time the phrase is heard, capped by scoring.maxPoints.fillerWords. The 5-point tier comes from the Marist annoying-word polls; the rest is judgment and should be tuned. Current slang is deliberately left off until verified.",
+    "5": ["whatever", "no offense but", "with all due respect", "to tell you the truth"],
+    "3": ["literally", "it is what it is", "i can't even", "just saying", "actually"],
+    "2": ["like", "dude", "bro", "you know", "obviously", "just kidding"]
+  },
+  "quizQuestions": {
+    "note": "Yes or no. A yes adds points. Questions 1 to 5 are backed by published polls; 6 to 10 are guesses to be tested.",
+    "items": [
+      "Do you play videos out loud in public?",
+      "Do you talk during movies?",
+      "Are you usually late?",
+      "Do you cut in line?",
+      "Do you board before people get off?",
+      "Do you reply-all?",
+      "Do you say \"no offense, but\" and then offend?",
+      "Do you clap when the plane lands?",
+      "Do you leave voicemails?",
+      "Do you tell people about your dreams?"
+    ],
+    "friendsNote": "Friends Mode: the same questions in the same order, asked about a friend. Keep one line per question, matching the list above.",
+    "friendsItems": [
+      "Does your friend play videos out loud in public?",
+      "Does your friend talk during movies?",
+      "Is your friend usually late?",
+      "Does your friend cut in line?",
+      "Does your friend board before people get off?",
+      "Does your friend reply-all?",
+      "Does your friend say \"no offense, but\" and then offend?",
+      "Does your friend clap when the plane lands?",
+      "Does your friend leave voicemails?",
+      "Does your friend tell people about their dreams?"
+    ],
+    "secondsPerQuestion": 5
+  }
+}
