@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "note": "All swappable words for the app. Levels are ordered from 1 (least annoying) to 10 (most). Each level has one badge. Edit here, never in code.",
   "remoteUpdate": {
     "note": "Where the app looks for a newer copy of this file on launch. Must start with https://. Empty means no update check. To publish new words: raise \"version\" above, then upload the whole file to this address.",
@@ -78,7 +78,8 @@
     "challengeButton": "Challenge a friend",
     "challengeMessage": "I scored {level} out of 10 on How Annoying Are You? ({name}). I dare you to beat that.",
     "footer": "15 seconds. One bell. No mercy.",
-    "failed": "Could not open sharing. Try again."
+    "failed": "Could not open sharing. Try again.",
+    "makingVideo": "Making your video…"
   },
   "statLine": "You annoy {level} out of 10 people within earshot.",
   "talkPrompts": [
