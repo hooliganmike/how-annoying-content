@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "note": "All swappable words for the app. Levels are ordered from 1 (least annoying) to 10 (most). Each level has one badge. Edit here, never in code.",
   "remoteUpdate": {
     "note": "Where the app looks for a newer copy of this file on launch. Must start with https://. Empty means no update check. To publish new words: raise \"version\" above, then upload the whole file to this address.",
@@ -31,6 +31,7 @@
     "bruh": "BRUH.",
     "micOn": "Mic on",
     "timeUp": "Time's up!",
+    "letsSee": "Let's see...",
     "wham": "Wham!",
     "again": "Again",
     "levelOfTen": "Level {level} of 10",
@@ -43,7 +44,7 @@
     "taglineFriends": "Pass the phone. Rat out your friend.",
     "yes": "Yes",
     "no": "No",
-    "questionOf": "Question {n} of {count}",
+    "questionOf": "{n} of {count}",
     "soundOn": "Sound on",
     "soundOff": "Sound off",
     "noAds": "No ads",
@@ -123,7 +124,7 @@
     "2": ["like", "dude", "bro", "you know", "obviously", "just kidding"]
   },
   "quizQuestions": {
-    "note": "Yes or no. A yes adds points; every question counts the same. Each game asks questionsPerGame of them, picked at random with no repeats, avoiding the player's last game where possible. Questions 1 to 5 are backed by published polls; 6 to 40 are guesses to be tested. Suitable for ages 13+. Each question must fit two lines of the question box (a test checks this).",
+    "note": "Yes or no. A yes adds points; every question counts the same. Each game asks questionsPerGame of them. Rotation: a game takes the questions the player has not seen for longest (never seen first, in random order), so no question comes back until most of the list has been asked; Quiz and Friends Mode share this. Questions 1 to 5 are backed by published polls; the rest are guesses to be tested. Every question must be fine for any age. Each must fit the question screen in the title font, also with large text on (a test checks this).",
     "items": [
       "Do you play videos out loud in public?",
       "Do you talk during movies?",
@@ -164,7 +165,28 @@
       "Do you leave cabinet doors open?",
       "Do you text the group chat at 2 a.m.?",
       "Do you ask \"did you get my email?\" right after sending it?",
-      "Do you talk to the TV?"
+      "Do you talk to the TV?",
+      "Do you reply \"k\" to long messages?",
+      "Do you start a story, then say \"never mind\"?",
+      "Do you microwave fish at work?",
+      "Do you take phone calls in the bathroom?",
+      "Do you say \"I told you so\"?",
+      "Do you stand too close in line?",
+      "Do you ask quiet people why they are so quiet?",
+      "Do you keep asking \"are we there yet?\" on trips?",
+      "Do you say \"I'm bored\" every five minutes?",
+      "Do you copy what people say in a silly voice?",
+      "Do you kick the back of people's seats?",
+      "Do you remind the teacher about homework?",
+      "Do you yell \"I'm telling!\" over little things?",
+      "Do you ask \"what?\" right after someone explains?",
+      "Do you take the last slice without asking?",
+      "Do you spam the group chat with memes?",
+      "Do you send voice messages longer than a minute?",
+      "Do you quote the same video over and over?",
+      "Do you say \"one more game\" five times?",
+      "Do you tell people how to play their own game?",
+      "Do you take forever to pick a movie?"
     ],
     "friendsNote": "Friends Mode: the same questions in the same order, asked about a friend. Keep one line per question, matching the list above.",
     "friendsItems": [
@@ -207,9 +229,33 @@
       "Does your friend leave cabinet doors open?",
       "Does your friend text the group chat at 2 a.m.?",
       "Does your friend ask \"did you get my email?\" right after sending it?",
-      "Does your friend talk to the TV?"
+      "Does your friend talk to the TV?",
+      "Does your friend reply \"k\" to long messages?",
+      "Does your friend start a story, then say \"never mind\"?",
+      "Does your friend microwave fish at work?",
+      "Does your friend take phone calls in the bathroom?",
+      "Does your friend say \"I told you so\"?",
+      "Does your friend stand too close in line?",
+      "Does your friend ask quiet people why they are so quiet?",
+      "Does your friend keep asking \"are we there yet?\" on trips?",
+      "Does your friend say \"I'm bored\" every five minutes?",
+      "Does your friend copy what people say in a silly voice?",
+      "Does your friend kick the back of people's seats?",
+      "Does your friend remind the teacher about homework?",
+      "Does your friend yell \"I'm telling!\" over little things?",
+      "Does your friend ask \"what?\" right after someone explains?",
+      "Does your friend take the last slice without asking?",
+      "Does your friend spam the group chat with memes?",
+      "Does your friend send voice messages longer than a minute?",
+      "Does your friend quote the same video over and over?",
+      "Does your friend say \"one more game\" five times?",
+      "Does your friend tell people how to play their own game?",
+      "Does your friend take forever to pick a movie?"
     ],
+    "groupsNote": "One per question, same order: \"family\" (written with kids and families in mind) or \"general\". Each game asks familyPerGame family questions (fewer if there are not enough) and general ones for the rest, so every game has a spread for different ages.",
+    "groups": ["general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "family", "family", "family", "family", "family", "family", "family", "family", "family", "family", "family", "family", "family", "family", "family"],
     "questionsPerGame": 10,
+    "familyPerGame": 3,
     "secondsPerQuestion": 10
   }
 }
