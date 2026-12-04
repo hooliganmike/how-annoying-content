@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 11,
   "note": "All swappable words for the app. Levels are ordered from 1 (least annoying) to 10 (most). Each level has one badge. Edit here, never in code.",
   "remoteUpdate": {
     "note": "Where the app looks for a newer copy of this file on launch. Must start with https://. Empty means no update check. To publish new words: raise \"version\" above, then upload the whole file to this address.",
@@ -29,8 +29,8 @@
     "tagline": "15 seconds. One bell. No mercy.",
     "tapPrompt": "Tap the bell",
     "bruh": "BRUH.",
-    "listeningPrefix": "Keep talking.",
-    "timeUp": "Time is up",
+    "micOn": "Mic on",
+    "timeUp": "Time's up!",
     "wham": "Wham!",
     "again": "Again",
     "levelOfTen": "Level {level} of 10",
@@ -47,6 +47,7 @@
     "soundOn": "Sound on",
     "soundOff": "Sound off",
     "noAds": "No ads",
+    "sike": "SIKE!",
     "removeAdsTitle": "Remove ads",
     "removeAdsBody": "One purchase removes all ads for good.",
     "removeAdsBuy": "Remove ads",
@@ -83,13 +84,20 @@
     "makingVideo": "Making your video…"
   },
   "statLine": "You annoy {level} out of 10 people within earshot.",
+  "talkPromptsNote": "Talk round questions, shown big in the middle of the screen for the 15 seconds. Each round picks one at random, never the same one twice in a row, and avoids the last three where possible. Each must fit the question box in the title font, also with large text on (a test checks this).",
   "talkPrompts": [
     "Tell us about your weekend.",
+    "Describe your perfect sandwich.",
+    "What's your most controversial food opinion?",
     "Explain your job to a five-year-old.",
-    "Describe the last thing you ate. In detail.",
-    "Tell us why your favorite show is the best.",
-    "Complain about traffic.",
-    "Give us your hottest take."
+    "What's the worst movie you've ever seen, and why?",
+    "Describe your morning routine in detail.",
+    "What would you do with a million dollars?",
+    "Tell us about your pet, or the pet you want.",
+    "What's a hill you'll die on?",
+    "Convince us your favorite show is the best ever.",
+    "What's the best trip you've ever taken?",
+    "Complain about something. Anything."
   ],
   "scoring": {
     "note": "Starting weights. Tune after the Step 1 listening test with real voices.",
