@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "note": "All swappable words for the app. Levels are ordered from 1 (least annoying) to 10 (most). Each level has one badge. Edit here, never in code.",
   "remoteUpdate": {
     "note": "Where the app looks for a newer copy of this file on launch. Must start with https://. Empty means no update check. To publish new words: raise \"version\" above, then upload the whole file to this address.",
@@ -17,6 +17,79 @@
     { "level": 9,  "name": "Certified Vibe Menace",   "badge": "The Speakerphone",    "icon": "09-speakerphone.svg", "roast": "The whole store knows your business." },
     { "level": 10, "name": "Final Boss of Cringe",    "badge": "The 6 A.M. Alarm",    "icon": "10-alarm.svg",        "roast": "Nobody asked for you. Nobody can stop you." }
   ],
+  "moreRoastsNote": "More roasts for each level, beside the level's own \"roast\" above. Each result picks one of them all at random, never the same one twice in a row for a level.",
+  "moreRoasts": {
+    "1": [
+      "The pilot can't hear you. The pilot has never heard you.",
+      "Do you clap when the bus stops too?",
+      "Gravity did most of the work.",
+      "Row 23 thanks you for the concert.",
+      "Save some applause for the baggage claim."
+    ],
+    "2": [
+      "There's a line behind you. It has a line behind it.",
+      "Sidewalks have a minimum speed. You haven't found it.",
+      "You walk like the Wi-Fi is buffering.",
+      "A snail just passed you and said sorry.",
+      "Three across. Zero urgency."
+    ],
+    "3": [
+      "The movie started. So did your shower.",
+      "Your five minutes uses a different clock.",
+      "People tell you the wrong time on purpose now.",
+      "The party started. Then it ended. Then you texted.",
+      "You're not fashionably late. You're just late."
+    ],
+    "4": [
+      "The cart return was 12 steps away. We counted.",
+      "That cart is in someone's parking spot now.",
+      "Somewhere a cart is rolling toward a parked car because of you.",
+      "You were so close to being a good person.",
+      "The cart did nothing to deserve this."
+    ],
+    "5": [
+      "That story had three endings and you used all of them.",
+      "Your \"long story short\" was a lie.",
+      "You said \"anyway\" four times and never went anywhere.",
+      "People nod so you'll stop. You don't stop.",
+      "Your voicemails need chapters."
+    ],
+    "6": [
+      "We can hear your lunch from here.",
+      "That chip never stood a chance. Neither did we.",
+      "You eat cereal like it owes you money.",
+      "Mouth closed is a free upgrade.",
+      "Gum was a mistake for you."
+    ],
+    "7": [
+      "The movie has subtitles. It doesn't need commentary.",
+      "\"Who's that guy?\" Watch the movie and find out.",
+      "You asked what's happening. We'd all know if you stopped.",
+      "The theater went quiet for a reason. You missed it.",
+      "You whisper \"this is the good part\" during the good part."
+    ],
+    "8": [
+      "Your inside voice is outside.",
+      "You whisper like a leaf blower.",
+      "Three tables away, they know your order.",
+      "You never needed a mic. Please never get one.",
+      "Volume is not a personality."
+    ],
+    "9": [
+      "Nobody on this bus asked to join your call.",
+      "That call had two people. You invited forty.",
+      "Headphones exist. They are very affordable.",
+      "We all heard the hold music. It was not good.",
+      "Your mom says hi. We know because we heard."
+    ],
+    "10": [
+      "You go off at 6 a.m. There is no snooze.",
+      "Five alarms. You sleep through them. We don't.",
+      "There is no level 11. They built this one for you.",
+      "The bell rang itself to get away.",
+      "You did all nine things at once. In a library."
+    ]
+  },
   "resultTiers": [
     { "levels": [1, 3],   "banner": "Barely a nuisance",  "primaryButton": "Try harder",    "shareButton": "Share anyway" },
     { "levels": [4, 6],   "banner": "Certified annoying", "primaryButton": "Share it",      "shareButton": "Share it" },
@@ -93,7 +166,7 @@
     "challengeMessage": "I scored {level} out of 10 on How Annoying Are You? ({name}). I dare you to beat that.",
     "footer": "15 seconds. One bell. No mercy.",
     "failed": "Could not open sharing. Try again.",
-    "makingVideo": "Making your video…"
+    "makingVideo": "Making your GIF…"
   },
   "friends": {
     "note": "Friends Mode, two rounds on one phone: the person being judged answers about themselves, then hands the phone to a friend, who answers the same questions about them. {name} is the first name typed on the name screen; each line has a NoName version for when the player tapped \"My friend\" instead. The questions come from quizQuestions.friendsItems with \"your friend\" swapped for the name. The friend's level earns the badge and sounds. Names stay on the phone.",
@@ -131,7 +204,9 @@
           "Everyone can hear it except you.",
           "Your friends have been too polite to say it. Until now.",
           "Your rating and reality are not on speaking terms.",
-          "You're not a little annoying. Ask anyone."
+          "You're not a little annoying. Ask anyone.",
+          "The mirror has been lying to you.",
+          "You gave yourself a discount. Your friend charged full price."
         ]
       },
       "selfAware": {
@@ -140,7 +215,10 @@
           "You know exactly what you're doing. That's worse.",
           "Annoying, but honest about it.",
           "No notes. You already know.",
-          "Self-aware and still doing it. Respect."
+          "Self-aware and still doing it. Respect.",
+          "You and your friend agree. That almost never happens.",
+          "At least you're honest. Loudly.",
+          "You read the room. Then you ignored it."
         ]
       },
       "tooHard": {
@@ -149,12 +227,28 @@
           "You're not as bad as you think. Relax.",
           "Your friend thinks you're fine. Mostly.",
           "Stop apologizing. You're doing great.",
-          "Plot twist: people actually like you."
+          "Plot twist: people actually like you.",
+          "You confessed to things nobody noticed.",
+          "Your friend likes you more than you do.",
+          "You turned yourself in for nothing."
         ]
       }
     }
   },
   "statLine": "You annoy {level} out of 10 people within earshot.",
+  "moreStatLinesNote": "More stat lines, beside \"statLine\" above. Each result picks one of them all at random, never the same one twice in a row. \"skipLevels\": levels where a line reads wrong (at 1: \"1 out of 10 ... have\"; at 10 the card adds \"All of them.\", which clashes with a second sentence).",
+  "moreStatLines": [
+    { "line": "{level} out of 10 group chats have you on mute.", "skipLevels": [1] },
+    "{level} out of 10 people saw you coming and took the stairs.",
+    { "line": "{level} out of 10 coworkers suddenly \"have a call\".", "skipLevels": [1] },
+    { "line": "{level} out of 10 neighbors know your schedule. Not by choice.", "skipLevels": [1, 10] },
+    "{level} out of 10 strangers sighed near you today.",
+    "{level} out of 10 friends typed \"lol\" and put the phone down.",
+    "{level} out of 10 waiters drew straws for your table.",
+    { "line": "{level} out of 10 people in line behind you are judging.", "skipLevels": [1] },
+    "{level} out of 10 people pretended not to see you wave.",
+    { "line": "{level} out of 10 dogs still like you. That's something.", "skipLevels": [1, 10] }
+  ],
   "talkPromptsNote": "Talk round questions, shown big in the middle of the screen for the 15 seconds. Each round picks one at random, never the same one twice in a row, and avoids the last three where possible. Each must fit the question box in the title font, also with large text on (a test checks this).",
   "talkPrompts": [
     "Tell us about your weekend.",
@@ -326,6 +420,49 @@
     "groups": ["general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "general", "family", "family", "family", "family", "family", "family", "family", "family", "family", "family", "family", "family", "family", "family", "family"],
     "questionsPerGame": 10,
     "familyPerGame": 3,
-    "secondsPerQuestion": 10
+    "secondsPerQuestion": 10,
+    "holidayNote": "The Holiday questions: added to the questions above only between \"from\" and \"to\" (month-day, on the phone's own calendar; the dates count, and the window may run over New Year). At most \"perGame\" of them in one game. Same format: items, friendsItems and groups in the same order.",
+    "holiday": {
+      "from": "11-01",
+      "to": "01-06",
+      "perGame": 3,
+      "items": [
+        "Do you send the same holiday photo to every group chat?",
+        "Do you play holiday music before Thanksgiving?",
+        "Do you shake presents to guess what's inside?",
+        "Do you ask \"is it time for presents yet?\" more than once?",
+        "Do you hover in the kitchen asking when dinner is ready?",
+        "Do you say \"I'm stuffed\" and then get dessert?",
+        "Do you hum the same holiday song all day?",
+        "Do you peek at presents early?",
+        "Do you make everyone wait while you photograph the food?",
+        "Do you tell the same holiday story every single year?",
+        "Do you regift and hope nobody notices?",
+        "Do you show up empty-handed and leave with leftovers?",
+        "Do you narrate everything you're doing while you cook?",
+        "Do you leave your decorations up until March?",
+        "Do you start arguments at the dinner table?",
+        "Do you ask \"what did you get me?\" before saying hello?"
+      ],
+      "friendsItems": [
+        "Does your friend send the same holiday photo to every group chat?",
+        "Does your friend play holiday music before Thanksgiving?",
+        "Does your friend shake presents to guess what's inside?",
+        "Does your friend ask \"is it time for presents yet?\" more than once?",
+        "Does your friend hover in the kitchen asking when dinner is ready?",
+        "Does your friend say \"I'm stuffed\" and then get dessert?",
+        "Does your friend hum the same holiday song all day?",
+        "Does your friend peek at presents early?",
+        "Does your friend make everyone wait while they photograph the food?",
+        "Does your friend tell the same holiday story every single year?",
+        "Does your friend regift and hope nobody notices?",
+        "Does your friend show up empty-handed and leave with leftovers?",
+        "Does your friend narrate everything they're doing while they cook?",
+        "Does your friend leave their decorations up until March?",
+        "Does your friend start arguments at the dinner table?",
+        "Does your friend ask \"what did you get me?\" before saying hello?"
+      ],
+      "groups": ["general", "general", "family", "family", "family", "family", "family", "family", "general", "general", "general", "general", "general", "general", "general", "family"]
+    }
   }
 }
