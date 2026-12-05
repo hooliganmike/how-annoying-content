@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 16,
   "note": "All swappable words for the app. Levels are ordered from 1 (least annoying) to 10 (most). Each level has one badge. Edit here, never in code.",
   "remoteUpdate": {
     "note": "Where the app looks for a newer copy of this file on launch. Must start with https://. Empty means no update check. To publish new words: raise \"version\" above, then upload the whole file to this address.",
@@ -71,8 +71,19 @@
     "partNoPauses": "Non-stop",
     "consentWait": "One moment…",
     "roundFailed": "Something went wrong. Tap the bell to try again.",
-    "noWordsHeard": "We couldn't hear you clearly. Hold the phone closer and try again."
+    "noWordsHeard": "We couldn't hear you clearly. Hold the phone closer and try again.",
+    "mumble": "Mmph!",
+    "rocketLine": "It needed space. From you.",
+    "eggHint": "Psst. Press and hold a button.",
+    "eggHintTitle": "Psst. Press and hold the title."
   },
+  "mutedLines": [
+    "This is what your friends wish they could do to you.",
+    "Muted. The bell is still judging you.",
+    "You can mute the app. Nobody can mute you.",
+    "Mmph mmph mmph. (Translation: rude.)",
+    "Enjoy the quiet. Everyone near you is."
+  ],
   "share": {
     "note": "The shared picture and its message. {level}, {name} and {badge} are filled in. Leave link empty until the app has a store page; then put the link people should open.",
     "appName": "How Annoying Are You?",
@@ -83,6 +94,65 @@
     "footer": "15 seconds. One bell. No mercy.",
     "failed": "Could not open sharing. Try again.",
     "makingVideo": "Making your video…"
+  },
+  "friends": {
+    "note": "Friends Mode, two rounds on one phone: the person being judged answers about themselves, then hands the phone to a friend, who answers the same questions about them. {name} is the first name typed on the name screen; each line has a NoName version for when the player tapped \"My friend\" instead. The questions come from quizQuestions.friendsItems with \"your friend\" swapped for the name. The friend's level earns the badge and sounds. Names stay on the phone.",
+    "nameTitle": "Who's getting judged?",
+    "nameLabel": "First name",
+    "nameStart": "Start",
+    "noName": "My friend",
+    "noNameNote": "No name: the questions say \"your friend\"",
+    "quickRound": "Quick round: one round, no names",
+    "nameKept": "Names stay on this phone.",
+    "back": "Back",
+    "roundOne": "{name} answers",
+    "roundOneNoName": "You answer",
+    "roundTwo": "About {name}",
+    "roundTwoNoName": "About your friend",
+    "handoffTitle": "Pass the phone to someone who knows {name}",
+    "handoffTitleNoName": "Pass the phone to someone who knows you",
+    "handoffNoPeek": "{name}'s answers are hidden. No peeking!",
+    "handoffNoPeekNoName": "Your answers are hidden. No peeking!",
+    "handoffHold": "Hold when ready",
+    "selfSays": "{name} says",
+    "selfSaysNoName": "You say",
+    "friendSays": "Friend says",
+    "shareFooter": "Two rounds. One phone. No mercy.",
+    "hideName": "Hide name",
+    "showName": "Show name",
+    "shareMessage": "{name} rated themselves {self} of 10. A friend said {friend} of 10. Verdict: {verdict}. How annoying are you?",
+    "shareMessageNoName": "I rated myself {self} of 10. A friend said {friend} of 10. Verdict: {verdict}. How annoying are you?",
+    "sameWithin": 1,
+    "verdicts": {
+      "note": "Compares the two levels. \"denial\": the friend's level is higher by more than sameWithin; \"tooHard\": lower by more than sameWithin; otherwise \"selfAware\". One line is picked at random per result. Lines speak to the person being judged as \"you\", so they work with or without a name.",
+      "denial": {
+        "title": "In denial",
+        "lines": [
+          "Everyone can hear it except you.",
+          "Your friends have been too polite to say it. Until now.",
+          "Your rating and reality are not on speaking terms.",
+          "You're not a little annoying. Ask anyone."
+        ]
+      },
+      "selfAware": {
+        "title": "Surprisingly self-aware",
+        "lines": [
+          "You know exactly what you're doing. That's worse.",
+          "Annoying, but honest about it.",
+          "No notes. You already know.",
+          "Self-aware and still doing it. Respect."
+        ]
+      },
+      "tooHard": {
+        "title": "Too hard on yourself",
+        "lines": [
+          "You're not as bad as you think. Relax.",
+          "Your friend thinks you're fine. Mostly.",
+          "Stop apologizing. You're doing great.",
+          "Plot twist: people actually like you."
+        ]
+      }
+    }
   },
   "statLine": "You annoy {level} out of 10 people within earshot.",
   "talkPromptsNote": "Talk round questions, shown big in the middle of the screen for the 15 seconds. Each round picks one at random, never the same one twice in a row, and avoids the last three where possible. Each must fit the question box in the title font, also with large text on (a test checks this).",
