@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "note": "All swappable words for the app. Levels are ordered from 1 (least annoying) to 10 (most). Each level has one badge. Edit here, never in code.",
   "remoteUpdate": {
     "note": "Where the app looks for a newer copy of this file on launch. Must start with https://. Empty means no update check. To publish new words: raise \"version\" above, then upload the whole file to this address.",
@@ -142,6 +142,7 @@
     "partFillerWords": "Filler",
     "partRepetition": "Repeats",
     "partNoPauses": "Non-stop",
+    "partTotal": "Points",
     "consentWait": "One moment…",
     "roundFailed": "Something went wrong. Tap the bell to try again.",
     "noWordsHeard": "We couldn't hear you clearly. Hold the phone closer and try again.",
@@ -249,6 +250,24 @@
     "{level} out of 10 people pretended not to see you wave.",
     { "line": "{level} out of 10 dogs still like you. That's something.", "skipLevels": [1, 10] }
   ],
+  "receiptNote": "The offense receipt on a Talk result card: what the phone counted this round, only what it can be sure of. Lines in this order, at most maxLines; with fewer than minLines the card shows its stat line instead. filler: the most-said filler phrase (from annoyingWords), shown at fillerAtLeast times. repeat: the most-repeated word worth mentioning (3+ letters, not in notWorthSaying or a filler phrase), at repeatAtLeast times. nonstop: the longest stretch of words with no gap over pauseSec, in whole seconds, shown at nonstopAtLeast. words: words heard, shown at wordsAtLeast per 15 seconds. \"like\" right after a word in likeNotFillerAfter is the verb, not counted here. personalWorst: shown on any result above the player's highest level so far.",
+  "receipt": {
+    "title": "Receipt",
+    "filler": "Said \"{word}\" {count} times.",
+    "repeat": "\"{word}\" {count} times. We get it.",
+    "nonstop": "{seconds} seconds without a breath.",
+    "words": "{count} words in {seconds} seconds.",
+    "personalWorst": "New personal worst!",
+    "fillerAtLeast": 2,
+    "repeatAtLeast": 3,
+    "nonstopAtLeast": 6,
+    "wordsAtLeast": 35,
+    "pauseSec": 1.5,
+    "minLines": 2,
+    "maxLines": 3,
+    "likeNotFillerAfter": ["i", "you", "we", "they", "he", "she", "would", "i'd", "you'd", "we'd", "they'd", "don't", "didn't", "doesn't", "do", "does", "did", "really", "also", "look", "looks", "looked", "feel", "feels", "felt", "sound", "sounds", "seem", "seems", "more", "nothing", "something", "anything", "just"],
+    "notWorthSaying": ["have", "has", "had", "having", "not", "don't", "didn't", "can", "can't", "could", "would", "should", "will", "won't", "if", "know", "going", "gonna", "get", "got", "really", "very", "about", "all", "out", "one", "some", "more", "when", "who", "how", "why", "where", "because", "been", "from", "him", "her", "his", "our", "their", "than", "too", "also", "well", "yeah", "yes", "okay", "think", "want", "here", "now", "said", "say", "did", "does", "like", "there's", "that's", "you're", "they're", "we're", "can't", "let", "make", "thing", "things", "kind", "much", "any", "even", "back", "only", "over", "into", "then", "them", "these", "those", "which", "while", "would've"]
+  },
   "talkPromptsNote": "Talk round questions, shown big in the middle of the screen for the 15 seconds. Each round picks one at random, never the same one twice in a row, and avoids the last three where possible. Each must fit the question box in the title font, also with large text on (a test checks this).",
   "talkPrompts": [
     "Tell us about your weekend.",
@@ -262,7 +281,14 @@
     "What's a hill you'll die on?",
     "Convince us your favorite show is the best ever.",
     "What's the best trip you've ever taken?",
-    "Complain about something. Anything."
+    "Explain your coffee order.",
+    "Complain to a manager about nothing.",
+    "Describe your weekend like a sports announcer.",
+    "Sell us a used pencil. Make it sound amazing.",
+    "Give us a tour of your fridge.",
+    "Explain why you're late. Make it epic.",
+    "Narrate your breakfast like a nature show.",
+    "Accept an award for Best Napper."
   ],
   "scoring": {
     "note": "Starting weights. Tune after the Step 1 listening test with real voices.",
@@ -274,7 +300,7 @@
       "note": "How each measurement turns into points. Tune these after real rounds; no code change needed.",
       "loudness": { "note": "Average loudness while talking, 0 to 1. At or below zeroAt scores 0, at or above fullAt scores full points.", "zeroAt": 0.1, "fullAt": 0.7 },
       "repetition": { "note": "Extra times a word was repeated (said 3 times = 2 repeats). This many repeats scores full points.", "repeatsForFull": 5 },
-      "noPauses": { "note": "Longest pause in seconds. At or below fullAtOrBelowSec scores full points, at or above zeroAtSec scores 0. The points are then scaled by how long you talked (first word to last): fullCreditTalkingSec or more keeps them all, half that keeps half.", "fullAtOrBelowSec": 1.0, "zeroAtSec": 3.5, "fullCreditTalkingSec": 12 }
+      "noPauses": { "note": "Longest pause in seconds, from the gaps between words (both phones). At or below fullAtOrBelowSec scores full points, at or above zeroAtSec scores 0. The points are then scaled by how long you talked (first word to last): fullCreditTalkingSec or more keeps them all, half that keeps half.", "fullAtOrBelowSec": 1.5, "zeroAtSec": 3.5, "fullCreditTalkingSec": 12 }
     },
     "ignoreForRepeats": {
       "note": "Common little words that do not count as repeating yourself. Tune after testing.",
