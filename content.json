@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "note": "All swappable words for the app. Levels are ordered from 1 (least annoying) to 10 (most). Each level has one badge. Edit here, never in code.",
   "remoteUpdate": {
     "note": "Where the app looks for a newer copy of this file on launch. Must start with https://. Empty means no update check. To publish new words: raise \"version\" above, then upload the whole file to this address.",
@@ -266,6 +266,9 @@
     "points": "{points} pts",
     "level": "Level {level}",
     "skipped": "Skipped",
+    "standings": "Standings · {n} of {count} played",
+    "upSoon": "Up soon",
+    "upNext": "Up next: {name}",
     "share": "Share it",
     "again": "Play again",
     "done": "Done",
